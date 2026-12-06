@@ -19,6 +19,20 @@
       text-align: center;
       padding: 45px 20px;
     }
+    nav {
+      background-color: #244b78;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 8px 12px;
+      display: inline-block;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
     main {
       max-width: 900px;
       margin: 30px auto;
@@ -31,14 +45,25 @@
       border-radius: 10px;
       box-shadow: 0 2px 8px #00000012;
     }
-    h2 { color: #17365d; }
+    h2 {
+      color: #17365d;
+    }
+    h3 {
+      color: #244b78;
+    }
+    a {
+      color: #175ca8;
+    }
     footer {
+      background-color: #17365d;
+      color: white;
       text-align: center;
       padding: 20px;
     }
   </style>
 </head>
 <body>
+
   <header>
     <h1>Anneshia McKnight</h1>
     <h2 style="color:white;">Computer Science ePortfolio</h2>
@@ -47,96 +72,341 @@
     <p>Southern New Hampshire University</p>
   </header>
 
+  <nav aria-label="Portfolio navigation">
+    <a href="#about">About Me</a>
+    <a href="#assessment">Self-Assessment</a>
+    <a href="#software">Software Engineering</a>
+    <a href="#algorithms">Algorithms</a>
+    <a href="#databases">Databases</a>
+    <a href="#outcomes">Course Outcomes</a>
+  </nav>
+
   <main>
-    <section>
+
+    <section id="about">
       <h2>About Me</h2>
       <p>
         Welcome to my Computer Science ePortfolio.
-        I am pursuing my bachelor's degree in Computer
+        I am completing my Bachelor of Science in Computer
         Science with a concentration in Software Engineering
         at Southern New Hampshire University.
         My academic experience includes software development,
-        database management, algorithms, and problem-solving.
-        This portfolio will demonstrate my technical growth,
-        programming skills, and professional development.
+        database management, algorithms, artificial intelligence,
+        cybersecurity, and problem-solving.
+      </p>
+      <p>
+        This portfolio demonstrates my technical growth,
+        programming abilities, professional development,
+        and commitment to continuous learning.
+        My career goal is to transition into software engineering
+        or information technology and contribute to the
+        development of reliable, secure, and efficient
+        technology solutions.
       </p>
     </section>
 
-    <section>
-  <h2>Software Engineering and Design</h2>
-  <h3>Travlr Getaways: Search and Filter Enhancement</h3>
+    <section id="assessment">
+      <h2>Professional Self-Assessment</h2>
 
-  <p>
-    Travlr Getaways is a full-stack travel application originally
-    developed in CS-465 using Angular, Node.js, Express, and MongoDB.
-    For my CS-499 capstone, I enhanced the application by implementing
-    a reusable trip search and filtering feature.
-  </p>
+      <p>
+        Throughout my computer science program at Southern
+        New Hampshire University, I have developed a strong
+        foundation in programming, software engineering,
+        algorithms, databases, and secure software development.
+        Completing the program has strengthened my ability
+        to approach technical challenges systematically,
+        evaluate possible solutions, and communicate
+        technical information effectively.
+      </p>
 
-  <h3>Enhancements and Skills Demonstrated</h3>
-  <ul>
-    <li>Full-stack software design and development</li>
-    <li>REST API development and integration</li>
-    <li>Resort search, maximum price filtering, and sorting</li>
-    <li>Reusable services and separation of concerns</li>
-    <li>Input validation and secure error handling</li>
-    <li>Manual API and browser testing</li>
-  </ul>
+      <p>
+        My academic experience has helped me understand
+        the importance of collaboration and communication
+        in software development. Through classroom discussions,
+        instructor feedback, technical documentation, and
+        project reviews, I have learned to consider different
+        perspectives and explain technical decisions clearly.
+        These skills are important when working with technical
+        and nontechnical stakeholders.
+      </p>
 
-  <h3>Course Outcomes</h3>
-  <p>
-    This enhancement supports course outcomes 2, 3, 4, and 5
-    through professional communication, software design,
-    development tools, and secure programming practices.
-  </p>
+      <p>
+        My software engineering artifact, Travlr Getaways,
+        demonstrates my ability to develop and enhance
+        full-stack applications. By integrating Angular,
+        Node.js, Express, and MongoDB, I strengthened my
+        understanding of application architecture, REST APIs,
+        reusable components, input validation, and testing.
+      </p>
 
-  <h3>Project Artifacts and Narrative</h3>
-  <ul>
-    <li>
-      <a href="Travlr-Getaways-Enhancement-One.zip" download>
-        Download Original and Enhanced Source Code (ZIP)
-      </a>
-    </li>
-    <li>
-      <a href="CS499_Milestone2_Narrative.docx" download>
-        Download Enhancement One Narrative (Word)
-      </a>
-    </li>
-  </ul>
-</section>
-    <section>
+      <p>
+        My algorithms and data structures artifact,
+        the Pirate Intelligent Agent, demonstrates my
+        understanding of computational problem-solving,
+        artificial intelligence, reinforcement learning,
+        and pathfinding. Comparing different approaches
+        helped me understand the importance of algorithm
+        efficiency and selecting appropriate solutions
+        for specific problems.
+      </p>
+
+      <p>
+        My database enhancement demonstrates my ability
+        to improve data integrity, database organization,
+        query efficiency, and application security.
+        Working with MongoDB and Mongoose strengthened
+        my understanding of schema validation, indexing,
+        authentication, and secure data management.
+      </p>
+
+      <p>
+        Security has become an important consideration
+        throughout my development process. I recognize
+        the importance of validating user input,
+        protecting sensitive information, controlling
+        access to application resources, and evaluating
+        potential vulnerabilities.
+      </p>
+
+      <p>
+        Balancing my education with professional
+        responsibilities has strengthened my time
+        management, adaptability, persistence, and
+        problem-solving abilities. I intend to continue
+        developing these skills as I pursue a career
+        in software engineering or information technology.
+      </p>
+
+      <p>
+        Together, the three artifacts in this portfolio
+        demonstrate my growth across software design and
+        engineering, algorithms and data structures, and
+        databases. They represent my ability to apply
+        computer science principles to practical problems
+        and improve existing software solutions.
+      </p>
+    </section>
+
+    <section id="software">
+      <h2>Software Design and Engineering</h2>
+      <h3>Enhancement One: Travlr Getaways</h3>
+
+      <p>
+        Travlr Getaways is a full-stack travel application
+        originally developed in CS-465 using Angular,
+        Node.js, Express, and MongoDB.
+        For my CS-499 capstone, I enhanced the application
+        by implementing a reusable trip search and
+        filtering feature.
+      </p>
+
+      <h3>Enhancements and Skills Demonstrated</h3>
+      <ul>
+        <li>Full-stack software design and development</li>
+        <li>REST API development and integration</li>
+        <li>Resort search and maximum price filtering</li>
+        <li>Sorting and reusable application services</li>
+        <li>Separation of concerns</li>
+        <li>Input validation and secure error handling</li>
+        <li>Manual API and browser testing</li>
+      </ul>
+
+      <h3>Course Outcomes</h3>
+      <p>
+        This enhancement supports course outcomes 2, 3,
+        4, and 5 through professional communication,
+        software design, development tools, testing,
+        and secure programming practices.
+      </p>
+
+      <h3>Project Artifacts and Narrative</h3>
+      <ul>
+        <li>
+          <a href="Travlr-Getaways-Enhancement-One.zip" download>
+            Download Original and Enhanced Source Code (ZIP)
+          </a>
+        </li>
+        <li>
+          <a href="CS499-Milestone2-Submission.zip" download>
+            Download Complete Milestone Two Submission (ZIP)
+          </a>
+        </li>
+        <li>
+          <a href="CS499_Milestone2_Narrative.docx" download>
+            Download Enhancement One Narrative (Word)
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="algorithms">
       <h2>Algorithms and Data Structures</h2>
+      <h3>Enhancement Two: Pirate Intelligent Agent</h3>
+
       <p>
-        This section will highlight enhancements to my
-        Pirate Intelligent Agent project, including
-        navigation algorithms, problem-solving strategies,
-        and performance evaluation.
+        The Pirate Intelligent Agent was originally
+        developed in CS-370 to demonstrate artificial
+        intelligence and reinforcement learning through
+        a maze-navigation problem.
       </p>
+
+      <p>
+        For my capstone enhancement, I explored
+        breadth-first search as a traditional pathfinding
+        approach and compared algorithmic approaches
+        to solving the navigation problem.
+      </p>
+
+      <h3>Enhancements and Skills Demonstrated</h3>
+      <ul>
+        <li>Python programming</li>
+        <li>Artificial intelligence and reinforcement learning</li>
+        <li>Breadth-first search (BFS)</li>
+        <li>Maze navigation and pathfinding</li>
+        <li>Algorithm performance evaluation</li>
+        <li>Computational complexity and design trade-offs</li>
+        <li>Analytical problem-solving</li>
+      </ul>
+
+      <h3>Course Outcomes</h3>
+      <p>
+        This enhancement supports course outcomes 2, 3,
+        and 4 through technical documentation,
+        algorithmic evaluation, problem-solving,
+        and the application of computing tools.
+      </p>
+
+      <h3>Project Artifacts and Narrative</h3>
+      <ul>
+        <li>
+          <a href="CS499-Milestone3-Submission.zip" download>
+            Download Algorithms and Data Structures Submission (ZIP)
+          </a>
+        </li>
+        <li>
+          <a href="CS499_Milestone3_Enhancement_Narrative.docx" download>
+            Download Enhancement Two Narrative (Word)
+          </a>
+        </li>
+      </ul>
     </section>
 
-    <section>
+    <section id="databases">
       <h2>Databases</h2>
+      <h3>Enhancement Three: Travlr Getaways Database</h3>
+
       <p>
-        This section will demonstrate improvements to
-        MongoDB database functionality within my
-        Travlr Getaways application, including data
-        validation, queries, and database efficiency.
+        This artifact builds upon the MongoDB database
+        used in the Travlr Getaways full-stack application.
+        The enhancement focuses on improving data integrity,
+        database organization, query efficiency,
+        and application security.
+      </p>
+
+      <h3>Enhancements and Skills Demonstrated</h3>
+      <ul>
+        <li>MongoDB database management</li>
+        <li>Mongoose schema design and validation</li>
+        <li>Numeric data types for trip pricing</li>
+        <li>Database indexing and unique constraints</li>
+        <li>Query filtering and sorting</li>
+        <li>JSON Web Token authentication</li>
+        <li>Protected database write operations</li>
+        <li>Database and API testing</li>
+      </ul>
+
+      <h3>Course Outcomes</h3>
+      <p>
+        This enhancement supports course outcomes 2, 3,
+        4, and 5 through technical documentation,
+        database design, development tools,
+        data integrity, and secure access practices.
+      </p>
+
+      <h3>Project Artifacts and Narrative</h3>
+      <ul>
+        <li>
+          <a href="CS499-Milestone4-Submission.zip" download>
+            Download Database Enhancement Submission (ZIP)
+          </a>
+        </li>
+        <li>
+          <a href="CS499-Milestone4-Narrative.docx" download>
+            Download Enhancement Three Narrative (Word)
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="outcomes">
+      <h2>Computer Science Course Outcomes</h2>
+
+      <h3>Outcome 1: Collaboration and Decision-Making</h3>
+      <p>
+        My academic discussions, instructor feedback,
+        project reviews, and technical documentation
+        have helped me develop communication and
+        collaboration skills that support informed
+        technical decision-making.
+      </p>
+
+      <h3>Outcome 2: Professional Communication</h3>
+      <p>
+        My enhancement narratives, code review,
+        technical documentation, and ePortfolio
+        demonstrate my ability to communicate
+        technical concepts and project decisions.
+      </p>
+
+      <h3>Outcome 3: Computing Principles and Design</h3>
+      <p>
+        My software engineering, algorithms,
+        and database enhancements demonstrate
+        the application of computing principles
+        and consideration of design trade-offs.
+      </p>
+
+      <h3>Outcome 4: Computing Tools and Techniques</h3>
+      <p>
+        I applied established development tools
+        and techniques, including GitHub, Python,
+        Angular, Node.js, Express, MongoDB,
+        and software testing practices.
+      </p>
+
+      <h3>Outcome 5: Security Mindset</h3>
+      <p>
+        My enhancements incorporate security-minded
+        development practices through input validation,
+        error handling, authentication, database
+        constraints, and protected write operations.
       </p>
     </section>
 
-    <section>
+    <section id="development">
       <h2>Professional Development</h2>
       <p>
         My goal is to apply my education and technical
-        experience toward a career in software engineering.
-        This ePortfolio will continue to develop throughout
-        my CS-499 Computer Science Capstone course.
+        experience toward a career in software engineering
+        or information technology. I am committed to
+        continuous learning, professional growth,
+        ethical computing practices, and developing
+        technology solutions that address real-world needs.
       </p>
     </section>
+
   </main>
 
   <footer>
+    <p>Anneshia McKnight | Computer Science ePortfolio</p>
     <p>CS-499 Computer Science Capstone | SNHU</p>
+    <p>2026</p>
   </footer>
+
 </body>
 </html>
+
+
+ 
+      
+   
