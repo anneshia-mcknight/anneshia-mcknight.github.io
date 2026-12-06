@@ -1,527 +1,91 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anneshia McKnight | Computer Science ePortfolio</title>
-
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      background-color: #f4f6fa;
-      color: #243247;
-      line-height: 1.7;
-    }
-
-    header {
-      background-color: #17365d;
-      color: white;
-      text-align: center;
-      padding: 45px 20px;
-    }
-
-    nav {
-      background-color: #244b78;
-      text-align: center;
-      padding: 15px;
-    }
-
-    nav a {
-      color: white;
-      margin: 8px 12px;
-      display: inline-block;
-      text-decoration: none;
-    }
-
-    nav a:hover {
-      text-decoration: underline;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 30px auto;
-      padding: 0 20px;
-    }
-
-    section {
-      background: white;
-      padding: 25px;
-      margin-bottom: 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px #00000012;
-    }
-
-    h2 {
-      color: #17365d;
-    }
-
-    h3 {
-      color: #244b78;
-    }
-
-    a {
-      color: #175ca8;
-    }
-
-    a:hover {
-      color: #17365d;
-    }
-
-    .video-container {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      overflow: hidden;
-      border-radius: 8px;
-      background-color: #000;
-    }
-
-    .video-container iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    footer {
-      background-color: #17365d;
-      color: white;
-      text-align: center;
-      padding: 20px;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        padding: 30px 15px;
-      }
-
-      main {
-        padding: 0 12px;
-      }
-
-      section {
-        padding: 18px;
-      }
-
-      nav a {
-        margin: 6px 8px;
-      }
-    }
-  </style>
-</head>
-
-<body>
-
-  <header>
-    <h1>Anneshia McKnight</h1>
-    <h2 style="color:white;">Computer Science ePortfolio</h2>
-    <p>Bachelor of Science in Computer Science</p>
-    <p>Concentration: Software Engineering</p>
-    <p>Southern New Hampshire University</p>
-  </header>
-
-  <nav aria-label="Portfolio navigation">
-    <a href="#about">About Me</a>
-    <a href="#assessment">Self-Assessment</a>
-    <a href="#code-review">Code Review</a>
-    <a href="#software">Software Engineering</a>
-    <a href="#algorithms">Algorithms</a>
-    <a href="#databases">Databases</a>
-    <a href="#outcomes">Course Outcomes</a>
-  </nav>
-
-  <main>
-
-    <section id="about">
-      <h2>About Me</h2>
-
-      <p>
-        Welcome to my Computer Science ePortfolio.
-        I am completing my Bachelor of Science in Computer
-        Science with a concentration in Software Engineering
-        at Southern New Hampshire University.
-        My academic experience includes software development,
-        database management, algorithms, artificial intelligence,
-        cybersecurity, and problem-solving.
-      </p>
-
-      <p>
-        This portfolio demonstrates my technical growth,
-        programming abilities, professional development,
-        and commitment to continuous learning.
-        My career goal is to transition into software engineering
-        or information technology and contribute to the
-        development of reliable, secure, and efficient
-        technology solutions.
-      </p>
-    </section>
-
-    <section id="assessment">
-      <h2>Professional Self-Assessment</h2>
-
-      <p>
-        Throughout my computer science program at Southern
-        New Hampshire University, I have developed a strong
-        foundation in programming, software engineering,
-        algorithms, databases, and secure software development.
-        My education has strengthened my ability to approach
-        technical challenges systematically, evaluate possible
-        solutions, and communicate technical information
-        effectively.
-      </p>
-
-      <p>
-        My academic experience has helped me understand
-        the importance of collaboration and communication
-        in software development. Through classroom discussions,
-        instructor feedback, technical documentation, and
-        project reviews, I have learned to consider different
-        perspectives and explain technical decisions clearly.
-        These skills are important when working with technical
-        and nontechnical stakeholders.
-      </p>
-
-      <p>
-        My software engineering artifact, Travlr Getaways,
-        demonstrates my ability to develop and enhance
-        full-stack applications. By integrating Angular,
-        Node.js, Express, and MongoDB, I strengthened my
-        understanding of application architecture, REST APIs,
-        reusable components, input validation, and testing.
-      </p>
-
-      <p>
-        My algorithms and data structures artifact,
-        the Pirate Intelligent Agent, demonstrates my
-        understanding of computational problem-solving,
-        artificial intelligence, reinforcement learning,
-        and pathfinding. Comparing different approaches
-        helped me understand the importance of algorithm
-        efficiency and selecting appropriate solutions
-        for specific problems.
-      </p>
-
-      <p>
-        My database enhancement demonstrates my ability
-        to improve data integrity, database organization,
-        query efficiency, and application security.
-        Working with MongoDB and Mongoose strengthened
-        my understanding of schema validation, indexing,
-        authentication, and secure data management.
-      </p>
-
-      <p>
-        Security has become an important consideration
-        throughout my development process. I recognize
-        the importance of validating user input,
-        protecting sensitive information, controlling
-        access to application resources, and evaluating
-        potential vulnerabilities.
-      </p>
-
-      <p>
-        Balancing my education with professional
-        responsibilities has strengthened my time
-        management, adaptability, persistence, and
-        problem-solving abilities. I intend to continue
-        developing these skills as I pursue a career
-        in software engineering or information technology.
-      </p>
-
-      <p>
-        Together, the three artifacts in this portfolio
-        demonstrate my growth across software design and
-        engineering, algorithms and data structures, and
-        databases. They represent my ability to apply
-        computer science principles to practical problems
-        and improve existing software solutions.
-      </p>
-    </section>
-
-    <section id="code-review">
-      <h2>Code Review Video</h2>
-
-      <h3>Milestone One: Informal Code Review</h3>
-
-      <p>
-        This narrated code review presents my original
-        artifacts, proposed enhancements, technical
-        decisions, and connections to the computer
-        science course outcomes. The review introduces
-        the three artifact categories that form the
-        foundation of my capstone ePortfolio.
-      </p>
-
-      <div class="video-container">
-        <iframe
-          src="https://www.youtube.com/embed/3V4CIyS1YEw"
-          title="Anneshia McKnight CS-499 Capstone Code Review"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen>
-        </iframe>
-      </div>
-
-      <p>
-        Video duration: 24 minutes and 31 seconds.
-      </p>
-
-      <p>
-        If the embedded video does not play, use the
-        following link to watch it directly on YouTube.
-      </p>
-
-      <p>
-        <a href="https://youtu.be/3V4CIyS1YEw"
-           target="_blank"
-           rel="noopener noreferrer">
-          Watch My CS-499 Code Review Video on YouTube
-        </a>
-      </p>
-    </section>
-
-    <section id="software">
-      <h2>Software Design and Engineering</h2>
-
-      <h3>Enhancement One: Travlr Getaways</h3>
-
-      <p>
-        Travlr Getaways is a full-stack travel application
-        originally developed in CS-465 using Angular,
-        Node.js, Express, and MongoDB.
-        For my CS-499 capstone, I enhanced the application
-        by implementing a reusable trip search and
-        filtering feature.
-      </p>
-
-      <h3>Enhancements and Skills Demonstrated</h3>
-
-      <ul>
-        <li>Full-stack software design and development</li>
-        <li>REST API development and integration</li>
-        <li>Resort search and maximum price filtering</li>
-        <li>Sorting and reusable application services</li>
-        <li>Separation of concerns</li>
-        <li>Input validation and secure error handling</li>
-        <li>Manual API and browser testing</li>
-      </ul>
-
-      <h3>Course Outcomes</h3>
-
-      <p>
-        This enhancement supports course outcomes 2, 3,
-        4, and 5 through professional communication,
-        software design, development tools, testing,
-        and secure programming practices.
-      </p>
-
-      <h3>Project Artifacts and Narrative</h3>
-
-      <ul>
-        <li>
-          <a href="Travlr-Getaways-Enhancement-One.zip" download>
-            Download Original and Enhanced Source Code (ZIP)
-          </a>
-        </li>
-
-        <li>
-          <a href="CS499-Milestone2-Submission.zip" download>
-            Download Complete Milestone Two Submission (ZIP)
-          </a>
-        </li>
-
-        <li>
-          <a href="CS499_Milestone2_Narrative.docx" download>
-            Download Enhancement One Narrative (Word)
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section id="algorithms">
-      <h2>Algorithms and Data Structures</h2>
-
-      <h3>Enhancement Two: Pirate Intelligent Agent</h3>
-
-      <p>
-        The Pirate Intelligent Agent was originally
-        developed in CS-370 to demonstrate artificial
-        intelligence and reinforcement learning through
-        a maze-navigation problem.
-      </p>
-
-      <p>
-        For my capstone enhancement, I explored
-        breadth-first search as a traditional pathfinding
-        approach and compared algorithmic approaches
-        to solving the navigation problem.
-      </p>
-
-      <h3>Enhancements and Skills Demonstrated</h3>
-
-      <ul>
-        <li>Python programming</li>
-        <li>Artificial intelligence and reinforcement learning</li>
-        <li>Breadth-first search (BFS)</li>
-        <li>Maze navigation and pathfinding</li>
-        <li>Algorithm performance evaluation</li>
-        <li>Computational complexity and design trade-offs</li>
-        <li>Analytical problem-solving</li>
-      </ul>
-
-      <h3>Course Outcomes</h3>
-
-      <p>
-        This enhancement supports course outcomes 2, 3,
-        and 4 through technical documentation,
-        algorithmic evaluation, problem-solving,
-        and the application of computing tools.
-      </p>
-
-      <h3>Project Artifacts and Narrative</h3>
-
-      <ul>
-        <li>
-          <a href="CS499-Milestone3-Submission.zip" download>
-            Download Algorithms and Data Structures Submission (ZIP)
-          </a>
-        </li>
-
-        <li>
-          <a href="CS499_Milestone3_Enhancement_Narrative.docx" download>
-            Download Enhancement Two Narrative (Word)
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section id="databases">
-      <h2>Databases</h2>
-
-      <h3>Enhancement Three: Travlr Getaways Database</h3>
-
-      <p>
-        This artifact builds upon the MongoDB database
-        used in the Travlr Getaways full-stack application.
-        The enhancement focuses on improving data integrity,
-        database organization, query efficiency,
-        and application security.
-      </p>
-
-      <h3>Enhancements and Skills Demonstrated</h3>
-
-      <ul>
-        <li>MongoDB database management</li>
-        <li>Mongoose schema design and validation</li>
-        <li>Numeric data types for trip pricing</li>
-        <li>Database indexing and unique constraints</li>
-        <li>Query filtering and sorting</li>
-        <li>JSON Web Token authentication</li>
-        <li>Protected database write operations</li>
-        <li>Database and API testing</li>
-      </ul>
-
-      <h3>Course Outcomes</h3>
-
-      <p>
-        This enhancement supports course outcomes 2, 3,
-        4, and 5 through technical documentation,
-        database design, development tools,
-        data integrity, and secure access practices.
-      </p>
-
-      <h3>Project Artifacts and Narrative</h3>
-
-      <ul>
-        <li>
-          <a href="CS499-Milestone4-Submission.zip" download>
-            Download Database Enhancement Submission (ZIP)
-          </a>
-        </li>
-
-        <li>
-          <a href="CS499-Milestone4-Narrative.docx" download>
-            Download Enhancement Three Narrative (Word)
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section id="outcomes">
-      <h2>Computer Science Course Outcomes</h2>
-
-      <h3>Outcome 1: Collaboration and Decision-Making</h3>
-
-      <p>
-        My academic discussions, instructor feedback,
-        project reviews, and technical documentation
-        have helped me develop communication and
-        collaboration skills that support informed
-        technical decision-making.
-      </p>
-
-      <h3>Outcome 2: Professional Communication</h3>
-
-      <p>
-        My enhancement narratives, code review,
-        technical documentation, and ePortfolio
-        demonstrate my ability to communicate
-        technical concepts and project decisions.
-      </p>
-
-      <h3>Outcome 3: Computing Principles and Design</h3>
-
-      <p>
-        My software engineering, algorithms,
-        and database enhancements demonstrate
-        the application of computing principles
-        and consideration of design trade-offs.
-      </p>
-
-      <h3>Outcome 4: Computing Tools and Techniques</h3>
-
-      <p>
-        I applied established development tools
-        and techniques, including GitHub, Python,
-        Angular, Node.js, Express, MongoDB,
-        and software testing practices.
-      </p>
-
-      <h3>Outcome 5: Security Mindset</h3>
-
-      <p>
-        My enhancements incorporate security-minded
-        development practices through input validation,
-        error handling, authentication, database
-        constraints, and protected write operations.
-      </p>
-    </section>
-
-    <section id="development">
-      <h2>Professional Development</h2>
-
-      <p>
-        My goal is to apply my education and technical
-        experience toward a career in software engineering
-        or information technology. I am committed to
-        continuous learning, professional growth,
-        ethical computing practices, and developing
-        technology solutions that address real-world needs.
-      </p>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>Anneshia McKnight | Computer Science ePortfolio</p>
-    <p>CS-499 Computer Science Capstone | SNHU</p>
-    <p>2026</p>
-  </footer>
-
-</body>
-</html>
-
-
-       
-   
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Anneshia McKnight | Computer Science ePortfolio</title><style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 Arial,sans-serif;background:#f4f6fa;color:#243247}header,footer{background:#17365d;color:white;text-align:center;padding:35px 20px}nav{background:#244b78;text-align:center;padding:12px}nav a{color:white;display:inline-block;margin:6px 12px}main{max-width:900px;margin:30px auto;padding:0 16px}section{background:white;padding:25px;margin-bottom:20px;border-radius:10px;box-shadow:0 2px 8px #00000012}h2,h3,h4{color:#17365d;line-height:1.35}a{color:#175ca8;overflow-wrap:anywhere}iframe{width:100%;aspect-ratio:16/9;border:0}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #cbd5e1;padding:8px;text-align:left;vertical-align:top}.table-wrap{overflow-x:auto}a:focus-visible{outline:3px solid #d97706}@media(max-width:600px){section{padding:16px}}
+</style></head><body><header><h1>Anneshia McKnight</h1><p>Computer Science ePortfolio | Software Engineering</p><p>Southern New Hampshire University · CS-499</p></header><nav aria-label="Portfolio navigation"><a href="#assessment">Self-Assessment</a><a href="#code-review">Code Review</a><a href="#software">Software Engineering</a><a href="#algorithms">Algorithms</a><a href="#databases">Databases</a><a href="#outcomes">Course Outcomes</a><a href="#ai">AI Acknowledgment</a></nav><main><section id="assessment"><h2>Professional Self-Assessment</h2>
+<h3>Introduction and Professional Growth</h3><p>Throughout my computer science program at Southern New Hampshire University, I have developed a foundation in software engineering, programming, algorithms, databases, artificial intelligence, and cybersecurity. Balancing my education with professional responsibilities has strengthened my time management, adaptability, and perseverance. My goal is to transition into software engineering or information technology and develop reliable, secure solutions.</p>
+<h3>Collaboration and Communication</h3><p>Classroom discussions, peer responses, instructor feedback, and technical documentation have helped me consider different perspectives and communicate technical decisions. In CS-410, instructor feedback emphasized complete assembly documentation, appropriate syntax, and detailed explanations. Revising my work in response reinforced the importance of shared technical standards. My narrated code review, written narratives, and website demonstrate oral, written, and visual communication for technical and nontechnical audiences.</p>
+<h3>Software Design and Engineering</h3><p>In CS-465 I gained experience with Angular, Node.js, Express, MongoDB, and REST APIs. My Travlr Getaways enhancement separates search logic into a reusable service, validates filters, and limits results to 50 records. Manual API and browser tests covered valid and invalid inputs, empty results, and backend unavailability. This work strengthened my understanding of modular architecture and maintainability.</p>
+<h3>Algorithms and Data Structures</h3><p>My CS-370 Pirate Intelligent Agent enhancement implements breadth-first search using a queue, visited set, and parent mappings. BFS runs in O(V + E) time and O(V) auxiliary space. Tests succeeded from four starting positions, and an unreachable-maze test verified termination. A controlled comparison with a trained DQN model was not completed, which reinforced the importance of fair performance evaluation.</p>
+<h3>Databases</h3><p>My database enhancement converted three trip prices to numeric values, improved schema validation and indexes, and incorporated pagination and protected write operations. Testing confirmed page sizes of two and one records and rejection of invalid filters and unauthenticated writes. Small-scale query measurements illustrate indexing behavior but do not establish general performance gains.</p>
+<h3>Security and Professional Responsibility</h3><p>CS-410 introduced binary analysis, assembly language, vulnerability identification, and secure programming practices. My capstone work applies input validation, allowlisted query options, structured errors, authentication, and database constraints. I recognize the need for dependency remediation, larger-scale testing, and continued security review. Ethical computing and accurate reporting of limitations are important professional values.</p>
+<h3>Portfolio Integration and Career Goals</h3><p>The three artifacts that follow demonstrate complementary skills: full-stack feature design, algorithmic problem-solving, and database integrity and performance. Together with the code review and narratives, they provide evidence toward the five program outcomes. I intend to continue learning and applying these skills in a software engineering or information technology career.</p>
+</section><section id="code-review"><h2>Code Review Video</h2><p>Milestone One: Informal Code Review</p><iframe src="https://www.youtube.com/embed/3V4CIyS1YEw" title="CS-499 Code Review" loading="lazy" allowfullscreen></iframe><p><a href="https://youtu.be/3V4CIyS1YEw">Watch the code review on YouTube</a> (24:31)</p></section>
+<section id="software"><h2>Software Design and Engineering</h2><h3>Project artifacts</h3><ul><li><a href="CS499-Milestone2-Submission.zip" download>Download original and enhanced artifacts (ZIP)</a></li><li><a href="CS499_Milestone2_Narrative.docx" download>Download narrative (Word)</a></li></ul><h3>Full enhancement narrative</h3>
+<p>CS-499 Computer Science Capstone</p>
+<p>Milestone Two: Enhancement One</p>
+<p>Software Design and Engineering</p>
+<p>Travlr Getaways: Search and Filter Enhancement</p>
+<p>November 15, 2026</p>
+<h4>1. Artifact Description and Original Development</h4>
+<p>The artifact selected for this enhancement is the Travlr Getaways web application. The original application was developed as part of SNHU&#x27;s CS-465 Full Stack Development course in 2026. It is a full-stack travel application with an Express and Node.js backend, a MongoDB data layer, and an Angular administration interface. The application stores and displays trip information and includes API operations for retrieving and managing trips.</p>
+<p>For CS-499, I enhanced the existing application by adding a trip search feature. A user can search by resort name, set a maximum price per person, and choose how the results are sorted. The Angular interface sends the selected filters through a reusable data service to a new Express API search endpoint. The backend search logic is separated into its own service module.</p>
+<h4>2. Reason for Selecting the Artifact and Skills Demonstrated</h4>
+<p>I selected Travlr Getaways because it is a working full-stack application that gives me an opportunity to demonstrate software design and engineering skills in a project I developed during my program. The enhancement improves a real user task: finding trips that match a resort preference and a price limit. It also shows how the frontend, API, and database work together to provide a feature.</p>
+<p>The enhancement demonstrates several technical skills. I created a separate search service so that filtering and sorting logic is not placed directly in the route definition. I connected the service to the Express controller and API route, then connected the Angular interface through the TripData service. The search service validates filter names and values, safely escapes special characters in resort searches, supports case-insensitive matching, converts trip prices for numeric comparisons, supports four sorting choices, and limits the result set to 50 trips. The controller returns structured error responses for invalid filters and unexpected search failures.</p>
+<p>The Angular interface provides fields for the resort and maximum price, a sorting menu, and Search and Reset controls. It also displays loading, error, result-count, and no-results messages. These changes make the application easier to use while keeping responsibilities separated between the interface, data service, controller, and search service.</p>
+<h4>3. Enhancement Work and Testing</h4>
+<p>I added the backend search logic in app_api/services/trip-search.js and connected it to the trips controller and API routes. On the Angular side, I updated the TripData service to send optional search parameters and updated the trip-listing component and template to collect the filters and display the results. I also updated the trip-listing stylesheet.</p>
+<p>I tested the enhancement through the API using PowerShell and through the running Angular application in a browser. The tests included searching for the Emerald resort, filtering trips with a maximum price of 800, sorting trips from highest to lowest price, submitting an invalid negative maximum price, and searching for a resort that does not match any trip. The resort search returned Gale Reef, the price filter returned the trip priced at $799, and descending price sorting returned the trips in the expected order. The invalid price was rejected with a validation message, and a search with no matches returned an empty result list and a count of zero.</p>
+<p>I also tested the application while the Express backend was stopped. After refreshing the Angular application with the API unavailable, the interface displayed the message “Unable to load trips” rather than failing without an explanation. I then restarted the backend and confirmed that the server was running and MongoDB connected. This additional manual check verified that the application provides a user-facing message when it cannot reach the backend.</p>
+<p>These were manual API and browser tests. I did not add an automated test suite as part of this enhancement, so I am not representing the manual checks as automated tests.</p>
+<h4>4. Course Outcome Coverage</h4>
+<p>In my Module One planning, I identified Course Outcomes 2, 3, 4, and 5 as areas this Travlr artifact could support. I am keeping that planned outcome coverage. The enhancement provides additional evidence of my ability to design and implement a software feature, connect application layers, use appropriate development tools and techniques, and consider input validation and error handling as part of a dependable application.</p>
+<p>The work strengthens the artifact&#x27;s evidence because it goes beyond displaying existing trip data. It adds a complete search workflow across the Angular interface, the reusable client-side service, the Express API, and the MongoDB query. It also demonstrates attention to invalid input, unsupported filters, special characters in search terms, and limiting the number of returned records. The enhancement does not change the outcomes I identified in Module One; it gives me a more complete example to use when demonstrating them.</p>
+<h4>5. Reflection on the Enhancement Process</h4>
+<p>One of the main things I learned was how important it is to keep each part of an application focused on its responsibility. The Angular component collects the user&#x27;s choices, the TripData service communicates with the API, the controller handles the request and response, and the separate search service builds and runs the database search. Keeping those parts separate made the feature easier to understand and maintain.</p>
+<p>I also learned that a search feature needs more than a successful result. It must handle invalid values, unsupported options, empty results, and unexpected errors. Testing both the API and the browser helped me confirm that the feature worked across the application rather than only in one layer. One challenge was connecting the Angular controls to the existing API while preserving the behavior of the trip listing. I addressed this by using the existing data service and adding the search behavior without replacing the rest of the trip-management interface.</p>
+<p>Overall, this enhancement helped me build confidence in tracing a request through a full-stack application and making a focused improvement without rewriting the entire project. It also reinforced the value of testing expected results and error conditions, not just checking whether the page loads.</p>
+<h4>6. Use of Artificial Intelligence</h4>
+<p>I used ChatGPT (OpenAI) as a support tool during this enhancement. It helped me review the planned work, understand and troubleshoot code, organize the search implementation, and prepare this narrative. I reviewed the code in my project, followed the implementation steps, and tested the completed feature through the API and browser. I am responsible for the submitted work and for verifying that the final implementation behaves as described. AI assistance was used as a learning and support resource, not as a substitute for reviewing and testing the project.</p>
+<h4>7. Included Technical Files</h4>
+<p>The accompanying ZIP archive contains separate Original and Enhanced project folders. The original folder preserves the starting project. The enhanced folder contains the updated project. The archive excludes installed dependency folders, generated Angular cache/build output, and the private .env file. The .env.example file is retained where provided so that configuration requirements can be reviewed without exposing credentials.</p>
+<p>The primary source files changed for this enhancement are app_api/services/trip-search.js (new); app_api/controllers/trips.js; app_api/routes/index.js; app_admin/src/app/services/trip-data.ts; and the trip-listing TypeScript, HTML, and CSS files under app_admin/src/app/trip-listing/.</p>
+</section>
+<section id="algorithms"><h2>Algorithms and Data Structures</h2><h3>Project artifacts</h3><ul><li><a href="CS499-Milestone3-Submission.zip" download>Download original and enhanced artifacts (ZIP)</a></li><li><a href="CS499_Milestone3_Enhancement_Narrative.docx" download>Download narrative (Word)</a></li></ul><h3>Full enhancement narrative</h3>
+<p>CS-499 Milestone Three<br>Enhancement Two: Algorithms and Data Structure</p>
+<p>Enhancement Narrative | Pirate Intelligent Agent (CS-370)</p>
+<h4>1. Artifact Description</h4>
+<p>The artifact I selected is my Pirate Intelligent Agent project from CS-370, created in October 2026. The project uses a treasure maze in which a pirate agent attempts to navigate from a starting position to a treasure location. The original work includes a Jupyter notebook, a TreasureMaze environment, an experience-replay component, and deep Q-learning (DQN) training and evaluation code. The maze provides a practical way to examine how an algorithm makes decisions and how its performance can be evaluated.</p>
+<h4>2. Selection, Skills Demonstrated, and Enhancement</h4>
+<p>I selected this artifact because it connects my interest in artificial intelligence with a fundamental algorithms-and-data-structures problem: finding a valid route through a maze. It also gives me a way to compare two different problem-solving approaches. The original project uses reinforcement learning, while my enhancement adds a deterministic graph-search baseline using breadth-first search (BFS). I preserved the original project files and added the BFS implementation in bfs_search.py, along with a demonstration in the enhanced Jupyter notebook.</p>
+<p>The BFS implementation uses a first-in, first-out queue (collections.deque) to explore positions in layers, a visited set to avoid repeated exploration, and parent/action dictionaries to reconstruct the route. Because every valid move in this maze has equal cost, BFS finds a shortest path in number of moves whenever a path exists. The function reports whether the treasure was reached, the reconstructed path, move count, number of discovered cells, and execution time. It also returns an unsuccessful result when no route is available.</p>
+<p>In graph terms, BFS runs in O(V + E) time, where V is the number of reachable positions and E is the number of valid connections examined. Its queue, visited set, and parent mappings require O(V) auxiliary space; the reconstructed path also has at most O(V) positions. These design choices make the search explainable and prevent unnecessary repeated visits.</p>
+<h4>Testing and Evidence</h4>
+<div class="table-wrap"><table>
+<tr><th>Test</th><th>Observed result</th><th>Interpretation</th></tr>
+<tr><td>Original 8×8 maze, start (0, 0)</td><td>Success; 24 moves; 51 discovered cells</td><td>A shortest route was found to (7, 7).</td></tr>
+<tr><td>Other starting positions</td><td>(2, 0): 22; (4, 0): 24; (6, 0): 26 moves</td><td>BFS succeeded in all four tested starting positions, including (0, 0).</td></tr>
+<tr><td>Unreachable 3×3 maze</td><td>Success: False; path: []; 1 cell discovered</td><td>The algorithm terminated without crashing.</td></tr>
+</table></div>
+<p>The original notebook contains saved DQN training output through epoch 1,000, with a final recorded training win rate of 0.06 and a separate completion_check result of False. Those outputs are useful historical context, but they do not represent the same evaluation as the four BFS tests. I therefore do not claim a direct percentage improvement in win rate or execution speed. A controlled head-to-head comparison would require the same starting positions, success criteria, and timing procedure for both approaches.</p>
+<h4>3. Course Outcomes and Plan Updates</h4>
+<p>This enhancement most directly supports the program outcome of designing and evaluating computing solutions using algorithmic principles and appropriate computer science practices while considering trade-offs. It also supports communication of technical decisions through the annotated notebook, test evidence, and this narrative. The use of a queue, visited set, and parent mappings demonstrates how choosing data structures affects correctness, path reconstruction, and efficiency.</p>
+<p>My Module One plan was to add a BFS baseline to the Pirate Intelligent Agent and compare it with the existing DQN approach in terms of success, steps, and execution time. I implemented the BFS baseline and measured its behavior on the original maze and additional cases. One limitation is that I did not have a saved trained DQN model file available for a controlled rerun. Instead, I documented the original notebook’s saved DQN results and explicitly separated those historical results from the new BFS measurements. This is an update to the scope of the comparison, not evidence that both algorithms were benchmarked under identical conditions. The work also reflects the planned outcomes related to communicating technical work and using appropriate development tools; security was not a primary focus of this particular algorithm enhancement.</p>
+<h4>4. Reflection on the Enhancement Process</h4>
+<p>This enhancement helped me understand the difference between learning a policy through reinforcement learning and systematically exploring a graph to find a shortest route. The DQN agent learns from experience, while BFS uses the structure of the maze to search for a route with predictable shortest-path behavior in an unweighted environment. I learned why it is important to track visited states, preserve parent relationships, and test both successful and unsuccessful outcomes rather than relying on a single demonstration.</p>
+<p>One challenge was setting up the project files and Python environment so the original maze classes and new BFS module worked together. Another was determining what evidence from the original notebook could be used responsibly: the notebook preserved training logs, but no saved DQN model was found in the project folders. I addressed these issues by testing BFS independently, integrating a BFS demonstration into a copy of the notebook, keeping the original files separate, and recording the observed results. The next improvement would be to run both approaches from the same set of starts with identical evaluation rules and repeat the timing tests. Overall, the process strengthened my ability to reason about algorithms, verify results, and explain the limitations of an evaluation.</p>
+<h4>AI Assistance Acknowledgment</h4>
+<p>I used ChatGPT as a development and writing aid to help plan the BFS enhancement, troubleshoot PowerShell and Python commands, interpret test outputs, organize the comparison, and draft this narrative. I reviewed the project results and retained responsibility for testing, checking accuracy, and submitting the work. The BFS results described above come from tests run on my project files.</p>
+<h4>Submitted Artifact Files</h4>
+<p>The technical submission is intended to include the original CS-370 notebook and supporting Python files, the enhanced notebook and BFS module, and the supporting test and analysis text files. The Word narrative is submitted separately, as required by the Milestone Three instructions.</p>
+</section>
+<section id="databases"><h2>Databases</h2><h3>Project artifacts</h3><ul><li><a href="CS499-Milestone4-Submission.zip" download>Download original and enhanced artifacts (ZIP)</a></li><li><a href="CS499-Milestone4-Narrative.docx" download>Download narrative (Word)</a></li></ul><h3>Full enhancement narrative</h3>
+<h4>Milestone Four: Enhancement Three – Databases</h4>
+<p>Anneshia McKnight<br>Southern New Hampshire University<br>CS 499: Computer Science Capstone<br>November 28, 2026</p>
+<h4>Artifact Description</h4>
+<p>My selected artifact is Travlr Getaways, a full-stack travel application originally developed in CS 465 during fall 2026. The application uses Angular, Express, Node.js, and MongoDB with Mongoose to manage travel packages. I previously enhanced its search functionality for the software engineering and design category of my capstone. For this milestone, I built on that version to improve the database layer while preserving the earlier work.</p>
+<h4>Justification and Enhancements</h4>
+<p>I selected this artifact because it demonstrates how database design affects the reliability and usability of an entire application. The original database stored trip prices as strings and had inconsistent schema definitions. I consolidated the trip schema, converted the three existing prices to numeric values, and added required fields, length and range constraints, a unique trip code, and timestamps for new and updated records. These changes demonstrate my ability to model data and maintain its integrity.</p>
+<p>I added compound indexes for price and name sorting, as well as an index on the start date. I replaced the search aggregation that converted prices during queries with direct numeric filtering. The search API now supports validated pagination, a maximum page size of 50, and allowlisted filters and sorting options. The Angular service supports pagination parameters, although the existing interface does not expose page navigation controls. I also revised the seed script to preserve existing records rather than delete them.</p>
+<p>Testing demonstrated that the API returned two records on the first page and one on the second, rejected invalid filters, and denied an unauthenticated write request. I verified authenticated creation, updating, and deletion of a temporary trip, along with schema validation and duplicate-code rejection. The final database retained three trips. The revised seed script preserved all three existing records and successfully inserted three records into a separate fresh database.</p>
+<h4>Course Outcomes</h4>
+<p>I made substantial progress toward the outcomes identified in my Module One plan. Outcome 2, professional-quality communication, is demonstrated through this narrative and the documented testing and setup process. Outcome 3, designing and evaluating computing solutions while managing trade-offs, is demonstrated by comparing indexed and unindexed query execution. Outcome 4, applying appropriate techniques, skills, and tools to implement computing solutions, is demonstrated through MongoDB, Mongoose, schema migration, and API integration. Outcome 5, developing a security mindset, is demonstrated through field allowlisting, validation, unique constraints, authentication checks, and keeping credentials outside the submitted source code.</p>
+<p>I do not propose changing my planned outcome coverage. However, I would continue improving the artifact through larger-scale performance tests, dependency remediation, and pagination controls in the user interface. These are opportunities for further development rather than claims of completed work.</p>
+<h4>Reflection on the Enhancement Process</h4>
+<p>One of the most important lessons I learned was that choosing the correct data type affects both accuracy and query efficiency. Migrating prices from strings to numbers allowed the database to filter and sort directly. In a controlled comparison using the same three records, the forced collection scan examined three documents and took 14 milliseconds, while the compound-index query examined two documents and took 3 milliseconds. Both returned two matching records. The indexed plan avoided a separate sort. This single small-data test illustrates the execution-plan improvement, but it does not establish a general performance gain or directly benchmark the original application.</p>
+<p>I also learned the importance of isolating a database during development and testing changes without risking existing records. An authentication test initially failed because the local JWT secret was missing. Configuring a local secret allowed me to obtain a token and test protected operations. I learned that configuration and database integrity must be considered alongside application code. The Angular build succeeded with a bundle-size warning, and dependency audits reported unresolved vulnerabilities. These limitations mean that the artifact should not be considered production-ready.</p>
+<p>Overall, this enhancement strengthened my understanding of database modeling, query optimization, validation, and integration testing. It provides a practical example of my growth as a computer science student and my ability to evaluate and improve an existing software solution.</p>
+<h4>AI Usage Acknowledgment</h4>
+<p>I used OpenAI ChatGPT to assist with planning, generating and revising code, troubleshooting, interpreting test output, and drafting this narrative. I implemented the changes in my local development environment and ran the reported tests. I am responsible for reviewing the final submission and understanding the work presented.</p>
+</section>
+<section id="outcomes"><h2>Computer Science Program Outcomes</h2><h3>1. Collaboration and decision-making</h3><p>My response to instructor feedback in CS-410 and participation in peer discussions illustrate how feedback and shared standards inform technical decisions.</p><h3>2. Professional communication</h3><p>The narrated code review, written enhancement narratives, and organized website communicate technical work in oral, written, and visual formats.</p><h3>3. Computing solutions and design trade-offs</h3><p>The modular search service, BFS implementation and complexity analysis, and database design demonstrate different approaches to computing problems and their trade-offs.</p><h3>4. Computing tools and techniques</h3><p>The artifacts demonstrate Angular, Express, MongoDB, Python, GitHub, and manual testing techniques applied to practical computing problems.</p><h3>5. Security mindset</h3><p>Input validation, allowlisted filters, authentication, database constraints, and protected write operations demonstrate attention to security and data integrity. Remaining limitations are documented in the narratives.</p></section><section id="ai"><h2>AI Usage Acknowledgment</h2><p>I used OpenAI ChatGPT to assist with enhancement planning, code generation and revision, troubleshooting, interpreting test results, organizing my ePortfolio, and drafting and revising documentation. I am responsible for reviewing the submitted materials, verifying their accuracy, and understanding the technical work presented.</p></section></main><footer>Anneshia McKnight | CS-499 Computer Science Capstone | 2026</footer></body></html>
